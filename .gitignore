@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+.preview.err
+.preview.log
+tsconfig.tsbuildinfo
+
+2f32d498-fe67-4923-b824-b68641640038.png
+
+.DS_Store
+Thumbs.db
